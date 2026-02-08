@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>whatsapp Security Console</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <svg class="logo" viewBox="0 0 24 24" fill="red">
+    <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7z"/>
+  </svg>
+  <h1>whats-app Security Console</h1>
+</div>
+
+<div class="main">
+
+  <!-- LEFT -->
+  <div class="panel">
+    <div class="panel-title">Security Modules</div>
+    <div class="module">OAuth Binding <span>IDLE</span></div>
+    <div class="module">Session Integrity <span>IDLE</span></div>
+    <div class="module">Firewall <span>IDLE</span></div>
+    <div class="module">Threat Monitor <span>IDLE</span></div>
+  </div>
+
+  <!-- CENTER -->
+  <div class="center">
+    <div class="result-box">
+      <h2>Target Profile</h2>
+
+      <div class="target">
+        <strong>fajju 69 - 03120270776</strong><br>
+        whatsapp
+      </div>
+
+      <!-- BUTTON FIRST -->
+      <button class="action-btn" id="startBtn">
+        CHECK IF PROFILE CAN BE HACKED
+      </button>
+
+      <!-- RESULT (HIDDEN INITIALLY) -->
+      <div class="typing hidden" id="typing"></div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="panel right">
+    <div class="panel-title">Live Logs</div>
+    <div id="logs"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

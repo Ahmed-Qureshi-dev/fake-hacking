@@ -1,0 +1,145 @@
+:root {
+  --bg: #050505;
+  --panel: #0d0d0d;
+  --border: #2a0000;
+  --text: #e6e6e6;
+  --muted: #9b9b9b;
+  --red: #ff1a1a;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* HEADER */
+.header {
+  height: 60px;
+  background: black;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 12px;
+}
+
+.logo {
+  width: 26px;
+}
+
+.header h1 {
+  font-size: 15px;
+  color: var(--red);
+}
+
+/* LAYOUT */
+.main {
+  display: grid;
+  grid-template-columns: 260px 1fr 320px;
+  height: calc(100vh - 60px);
+}
+
+/* PANELS */
+.panel {
+  background: var(--panel);
+  border-right: 1px solid var(--border);
+  padding: 16px;
+}
+
+.panel.right {
+  border-left: 1px solid var(--border);
+  border-right: none;
+}
+
+.panel-title {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+/* MODULES */
+.module {
+  padding: 10px;
+  border: 1px solid var(--border);
+  margin-bottom: 8px;
+  font-size: 13px;
+  background: black;
+}
+
+.module span {
+  float: right;
+  color: var(--red);
+}
+
+/* CENTER */
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.result-box {
+  max-width: 760px;
+  width: 100%;
+  background: black;
+  border: 1px solid var(--border);
+  padding: 30px;
+  box-shadow: 0 0 25px rgba(255,0,0,0.15);
+}
+
+.result-box h2 {
+  color: var(--red);
+  margin-bottom: 10px;
+}
+
+.target {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 20px;
+  border-left: 3px solid var(--red);
+  padding-left: 10px;
+}
+
+.typing {
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-line;
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+.action-btn {
+  width: 100%;
+  padding: 14px;
+  background: black;
+  border: 1px solid var(--red);
+  color: var(--red);
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: var(--red);
+  color: black;
+}
+
+/* LOGS */
+.log {
+  font-size: 12px;
+  color: #ffb3b3;
+  margin-bottom: 6px;
+}
+.hidden {
+  display: none;
+}
